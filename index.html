@@ -65,7 +65,7 @@ body.dark .theme-toggle{background:#17243a;border-color:#344b6b;color:#e5edf8}
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="dialog"><div class="dialoghead"><div><div class="kind" id="dKind"></div><h2 id="dName"></h2></div><button class="close" id="close">×</button></div><div class="gallery" id="gallery"></div><p id="dDesc"></p><div class="fine" id="dMeta"></div><p id="dLinks"></p></div></div>
 <script>
 const API='https://horizon-rust.github.io/horizon-mods/index.json';
-const state={projects:[],revoked:new Set(),revokedIds:new Set(),favorites:new Set(),revokedIds:new Set(),cat:'all',sort:'downloads',query:'',favoritesOnly:false};
+const state={projects:[],revoked:new Set(),revokedIds:new Set(),favorites:new Set(),cat:'all',sort:'downloads',query:'',favoritesOnly:false};
 try{state.favorites=new Set(JSON.parse(localStorage.getItem('starling-hub-favorites')||'[]'))}catch{state.favorites=new Set()}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
